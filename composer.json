@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/vicidial-healthcare-appointment-setting",
+    "description": "VICIdial for Healthcare Appointment Setting: HIPAA-Compliant Patient Outreach and Reminders",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "healthcare",
+        "appointment",
+        "setting"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-healthcare-appointment-setting/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialHealthcareAppointmentSetting\\": "src/"
+        }
+    }
+}
